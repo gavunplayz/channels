@@ -1,0 +1,2 @@
+// Add the Realtime Database URL from Firebase Console > Realtime Database.
+export const firebaseConfig={apiKey:"AIzaSyDiVNgo0WGfSfhjKtNa45O797ceGKIxue8",authDomain:"rps-battle-royale-3ad15.firebaseapp.com",databaseURL:"PASTE_YOUR_REALTIME_DATABASE_URL_HERE",projectId:"rps-battle-royale-3ad15",storageBucket:"rps-battle-royale-3ad15.firebasestorage.app",messagingSenderId:"940015784380",appId:"1:940015784380:web:7fda325d61c606cd8e5bb9"};
